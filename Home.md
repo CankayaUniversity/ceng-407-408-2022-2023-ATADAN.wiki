@@ -1,4 +1,4 @@
-### ATADAN
+# ATADAN
 Akıllı Tarım İçin Akıllı Danışman
 
 ## ADVISOR
@@ -11,5 +11,4 @@ Dr. Öğr. Üyesi Gül TOKDEMİR
 * Gizem Akgönüllü  - 201911003
 
 ## WORK PLAN
-
-[Work_Plan.xlsx](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/files/9891550/Work_Plan.xlsx)
+[Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/files/9891550/Work_Plan.xlsx)

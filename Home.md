@@ -9,6 +9,7 @@ Dr. Öğr. Üyesi Gül TOKDEMİR
 * Aybüke Gökmen - 201811031
 * Umut Deniz Zorgül - 201811070
 * Gizem Akgönüllü  - 201911003
+* Onur Kenan Maraş - 201911039
 
 ## WORK PLAN
 [Work Plan](https://docs.google.com/spreadsheets/d/18XDsiJCZ2MdkBXQRdd1j-ROptnqp1F8V/edit?usp=sharing&ouid=110901088683765088493&rtpof=true&sd=true)

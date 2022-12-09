@@ -1,5 +1,3 @@
-[literature_reviewimiz.docx](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/files/10024489/literature_reviewimiz.docx)
-
 1.1	Abstract
 Agriculture, which forms the basis of our diet, is becoming increasingly important for humanity. The quality of agriculture has an important place in our lives when the increasing human population, global warming, diseases that occur in humans due to genetic and environmental factors are considered. In this literature review paper, we have benefited from x different conferences, journals, and articles such as Google Scholar search tool, IEEEXplore and Springer.
 

@@ -4,7 +4,11 @@ We are making an application for the analysis and detection of herbal diseases. 
 ### 1.1.1 Purpose
 AtadanSRS is a document created to give a detailed description of the requirements for the "ATADAN (Smart Advisor for Smart Agriculture)" project. In addition to defining the purpose, this document will provide information about interfaces and system restrictions. A comprehensive description of the project to be developed will be made. Therefore, this document will guide the development process. 
 ### 1.1.2 Scope of Project
+Plants have different kinds of diseases just like humans. If the people who take care of the plants do not have the necessary information, the diseases can spread among the plants and progress to a point where they cannot be treated. It is important to detect these diseases early, because the earlier they are detected, the faster the treatment process and at the same time, thanks to early diagnosis, the disease that develops in the plant prevents the transmission of the disease to other plants around it. 
 
+The application we have developed helps people dealing with plants in any field to reach the information they need about plant diseases. Its main purpose is to reduce and correct plant diseases as much as possible. The uploaded plant photos will be scanned in detail and compared with the data in the hands of the application, the correct determination will be reached. The use of the application by more people will increase the amount of data owned, and thus the consistency of the determinations will be more. 
+
+Thanks to the mobile application of Atadan, those who need it can be easily accessed. It is practical and easy to use and does not give the user any trouble. It only needs a photograph to reach the necessary information. It is much easier for the app to detect in well-lit photos with high clarity. In order to take up less space on the user's phone, it reaches the necessary data via the internet and adds the diseased plant photos uploaded by the user to the database. 
 ### 1.1.3 Glossary
 ![image](https://user-images.githubusercontent.com/101708004/206760863-7e7e027b-4593-4bf5-9ba3-0f4bdd4a9bbc.png)
 ### 1.1.4 Overview of Document

@@ -29,3 +29,13 @@ The memory space required for our application is about 40-50 mb. As the user use
 Minimum system requirements: above 4-gb ram, 1.6 GHz Quad-Core ARM Cortex, Android 8.0 (OREO), stable net connection for background AI Services.
 ### 1.2.2 Development Methodology 
 ### 1.2.3 Product Functions 
+1. ### 1.2.3.1 Login Page
+![image](https://user-images.githubusercontent.com/101708004/206766961-dbf78d28-d456-4e45-8b3e-3583eedffa22.png)
+2. ### 1.2.3.2 Edit Profile Page
+![image](https://user-images.githubusercontent.com/101708004/206767218-45ac5ec5-9d26-4602-8609-398533c2f6d4.png)
+3. ### 1.2.3.3 Add and Take Photo to Album
+![image](https://user-images.githubusercontent.com/101708004/206767545-97965c57-3aa4-453b-8537-8f01391ace04.png)
+4. ### 1.2.3.4 Find the Closest Pesticide Dealer
+![image](https://user-images.githubusercontent.com/101708004/206767682-020082e3-3b17-4bcd-8e80-af14da0e2ae5.png)
+5. ### 1.2.3.5 Show Natural and Chemical Solution Methods
+![image](https://user-images.githubusercontent.com/101708004/206767856-b2594fe5-4382-42ef-8c23-4faf344ff3e9.png)

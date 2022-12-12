@@ -39,3 +39,12 @@ Minimum system requirements: above 4-gb ram, 1.6 GHz Quad-Core ARM Cortex, Andro
  ![image](https://user-images.githubusercontent.com/101708004/206767682-020082e3-3b17-4bcd-8e80-af14da0e2ae5.png)
 1. ### 1.2.3.5 Show Natural and Chemical Solution Methods
  ![image](https://user-images.githubusercontent.com/101708004/206767856-b2594fe5-4382-42ef-8c23-4faf344ff3e9.png)
+1. ### 1.2.3.6 Analyze Plant Type  
+![image](https://user-images.githubusercontent.com/101708004/207108007-284e637f-804c-42c5-93e0-d86e2dd3efbd.png)
+1. ### 1.2.3.7 Analyze Disease 
+![image](https://user-images.githubusercontent.com/101708004/207108292-2d594023-2aab-4784-8e60-6ff22dc07424.png)
+1. ### 1.2.3.8 Ask to an Agricultural Engineer 
+![image](https://user-images.githubusercontent.com/101708004/207108591-364d9d30-228a-44b5-82b6-29c26bc375cd.png)
+1. ### 1.2.3.9 Contribute to Data Labeling
+![image](https://user-images.githubusercontent.com/101708004/207108712-a61f5eeb-7c16-4d26-92ca-6b5a93e4adce.png)
+

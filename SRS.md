@@ -31,20 +31,43 @@ Minimum system requirements: above 4-gb ram, 1.6 GHz Quad-Core ARM Cortex, Andro
 ### 1.2.3 Product Functions 
 1. ### 1.2.3.1 Login Page
  ![image](https://user-images.githubusercontent.com/101708004/206766961-dbf78d28-d456-4e45-8b3e-3583eedffa22.png)
+![image](https://user-images.githubusercontent.com/101708004/207686433-78feb1fc-9fa1-4f1b-907f-4b6e8885b508.png)
+
 1. ### 1.2.3.2 Edit Profile Page
  ![image](https://user-images.githubusercontent.com/101708004/206767218-45ac5ec5-9d26-4602-8609-398533c2f6d4.png)
+![image](https://user-images.githubusercontent.com/101708004/207687459-d3e21901-6fc8-4424-abdf-ee6ef30e8343.png)
+
+
 1. ### 1.2.3.3 Add and Take Photo to Album
  ![image](https://user-images.githubusercontent.com/101708004/206767545-97965c57-3aa4-453b-8537-8f01391ace04.png)
+![image](https://user-images.githubusercontent.com/101708004/207686903-1188a165-1eb3-4121-bf6a-0594a67d8501.png)
+
+
 1. ###  1.2.3.4 Find the Closest Pesticide Dealer
  ![image](https://user-images.githubusercontent.com/101708004/206767682-020082e3-3b17-4bcd-8e80-af14da0e2ae5.png)
+![image](https://user-images.githubusercontent.com/101708004/207687306-5c45e798-5e39-4361-b1c0-2e2af78c249b.png)
+
+
 1. ### 1.2.3.5 Show Natural and Chemical Solution Methods
  ![image](https://user-images.githubusercontent.com/101708004/206767856-b2594fe5-4382-42ef-8c23-4faf344ff3e9.png)
+![image](https://user-images.githubusercontent.com/101708004/207687607-e6926402-5fba-44c2-a052-47d2edafa2de.png)
+
+
 1. ### 1.2.3.6 Analyze Plant Type  
 ![image](https://user-images.githubusercontent.com/101708004/207108007-284e637f-804c-42c5-93e0-d86e2dd3efbd.png)
+![image](https://user-images.githubusercontent.com/101708004/207687725-57c982d2-79fc-4cf5-aeee-afad010410d6.png)
+
+
 1. ### 1.2.3.7 Analyze Disease 
 ![image](https://user-images.githubusercontent.com/101708004/207108292-2d594023-2aab-4784-8e60-6ff22dc07424.png)
+![image](https://user-images.githubusercontent.com/101708004/207687795-7b345fe7-5402-4d42-924b-6726d1191018.png)
+
 1. ### 1.2.3.8 Ask to an Agricultural Engineer 
 ![image](https://user-images.githubusercontent.com/101708004/207108591-364d9d30-228a-44b5-82b6-29c26bc375cd.png)
+![image](https://user-images.githubusercontent.com/101708004/207687952-97685d53-e3f6-48e5-ad29-70efa525c972.png)
+
+
 1. ### 1.2.3.9 Contribute to Data Labeling
 ![image](https://user-images.githubusercontent.com/101708004/207108712-a61f5eeb-7c16-4d26-92ca-6b5a93e4adce.png)
+![image](https://user-images.githubusercontent.com/101708004/207688251-5996bfdd-e94a-4f06-9a48-5251dab5d4aa.png)
 

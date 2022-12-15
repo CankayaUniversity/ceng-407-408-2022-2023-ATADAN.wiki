@@ -71,3 +71,20 @@ Minimum system requirements: above 4-gb ram, 1.6 GHz Quad-Core ARM Cortex, Andro
 ![image](https://user-images.githubusercontent.com/101708004/207108712-a61f5eeb-7c16-4d26-92ca-6b5a93e4adce.png)
 ![image](https://user-images.githubusercontent.com/101708004/207688251-5996bfdd-e94a-4f06-9a48-5251dab5d4aa.png)
 
+## 1.3 Software System Attributes
+There are some non-functional requirements here. These are the constraints that the system must operate within these requirements.
+### 1.3.1. Portability
+The application of the system must run on the Android operating system. With the phone application, our project will become very portable.
+### 1.3.2. Performance
+All users should be able to use the app at the same time. At the same time, it should be able to upload photos to the system from the gallery or with the camera.
+### 1.3.3. Usability
+The interface of the application will be quite simple and user-friendly. Users will be able to easily upload photos of their plants and see the result.
+### 1.3.4. Reliability
+First, we make sure that no bots are logged into this app. We will also use the user data in a separate database and only the administrator can access and modify the plant database of our application.
+### 1.3.5. Scalability
+As this system uses Machine Learning, as time goes on, the system recognizes plant species and plant diseases much more easily. We will also integrate the data we receive from users into our database. Therefore, ML algorithms will work much more smoothly as time goes on.
+### 1.3 6. Availability
+We will ensure that our application can be easily accessed by everyone by placing it in a store accessible to everyone, such as the Google Play Store.
+### 1.3.7. Security	
+To ensure security, we will put user data in a different database.
+

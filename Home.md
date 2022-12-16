@@ -13,3 +13,6 @@ Dr. Öğr. Üyesi Gül TOKDEMİR
 
 ## WORK PLAN
 [Work Plan](https://docs.google.com/spreadsheets/d/18XDsiJCZ2MdkBXQRdd1j-ROptnqp1F8V/edit?usp=sharing&ouid=110901088683765088493&rtpof=true&sd=true)
+
+## WEB PAGE
+[Web Page](https://www.atadan.net/)

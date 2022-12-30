@@ -47,11 +47,17 @@ The fulfillment of the conditions will be evaluated.
 ![image](https://user-images.githubusercontent.com/101708004/210090201-9612ffce-dc9e-4c9e-811d-3f566e8b4cff.png)
 ### 2.1.2 Class Diagram
 ### 2.1.3 Sequence Diagram
+### 2.1.3.1 Login Sequence Diagram
 ![Untitled-Page-1](https://user-images.githubusercontent.com/64708829/210114488-9006743e-96b9-4506-b075-ba6bbb89f6bb.png)
+### 2.1.3.2 Add and Take Photo Sequence Diagram
 ![Untitled-Page-2](https://user-images.githubusercontent.com/64708829/210114491-5d141b7d-8973-454e-9932-e65164896a1c.jpg)
+### 2.1.3.3 Find the Closest Pesticide Dealer
 ![Untitled-Page-3](https://user-images.githubusercontent.com/64708829/210114492-6a683afb-6b95-4c85-a9c2-59dd6e31e3d4.jpg)
+### 2.1.3.4 Show Chemical or Natural Solutions
 ![Untitled-Page-4](https://user-images.githubusercontent.com/64708829/210114493-686b8b13-0579-4744-a249-b37950b90845.jpg)
+### 2.1.3.5 Analyze Plant Type and Disease
 ![Untitled-Page-5](https://user-images.githubusercontent.com/64708829/210114494-c10f71e2-6942-4772-9644-3828fa8f6368.jpg)
+### 2.1.3.6 Ask to an Agricultural Engineer
 ![Untitled-Page-6](https://user-images.githubusercontent.com/64708829/210114497-6c21c708-f96d-4dcb-b489-9e178f651651.jpg)
 
 ### 2.2 User Interface Design

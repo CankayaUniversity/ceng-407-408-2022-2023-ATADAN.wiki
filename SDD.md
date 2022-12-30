@@ -1,14 +1,10 @@
 ## **1. Introduction**
-
-
 ### 1.1 Purpose
 Plant diseases are one of the biggest problems faced by plant owners and agricultural people. This problem, which can be encountered in all plants, leads to bigger problems if not diagnosed and intervened in a timely manner. For example, some of the plant diseases are contagious, and they can quickly spread to the surrounding plants and cause great harm, especially to those who are engaged in agriculture. A mistake made in the diagnosis leads to the wrong treatment and causes similar problems. Consulting plant diseases with botanists is costly and time-consuming, and in time lost, disease can progress and spread. The Atadan project aims to diagnose plant diseases early and accurately, and thus to solve the problems that the plant owner and people engaged in agriculture may encounter, in an easy and cost-effective way.
 ### 1.2 Scope
 Atadan project offers applications that detect plant diseases to people who need it. It is enough for people who want to use the application to download it to their phone, the application is very easy to use, the user takes a photo of the plant that he thinks is diseased and uploads it to the application. The system examines the uploaded photo and detects the disease thanks to the dataset it has. After the determination, the user who uploads the photo is shared with the necessary information about the disease of the plant and solutions. If a successful result is obtained, the system adds the uploaded photo with the necessary information to the dataset.
 ### 1.3 Glossary
 ![image](https://user-images.githubusercontent.com/101708004/210088336-fc226e7e-b54b-4fcf-a5dd-d4bf94197c6e.png)
-
-
 ### 1.4 Overview of the Document
 In the first part of this document there is a table explaining the purpose, scope and terms used of the project.
 The second part is the architectural design section, it shows the development stages of the project. It also contains an architecture design that lists actors, exceptions, fundamental sequences, priorities, pre-conditions, and post-conditions, as well as a system class diagram. This section also contains the activity diagram for the scenario generator.
@@ -35,35 +31,39 @@ The fulfillment of the conditions will be evaluated.
 ### 2.1.1 Activity Diagram
 ### 2.1.1.1 Login Activity Diagram
 ![image](https://user-images.githubusercontent.com/101708004/210088750-637330ce-c32c-4c3b-9634-2a99cd2b2907.png)
-
 ### 2.1.1.2 Add and Take Photo Diagram
 ![image](https://user-images.githubusercontent.com/101708004/210088757-fb55686b-7648-4da3-951e-105495c1b768.png)
-
 ### 2.1.1.3 Find the Closest Pesticide Dealer
 ![image](https://user-images.githubusercontent.com/101708004/210088767-89441b64-32f4-4a8b-9ed1-1b19e92955bb.png)
-
 ### 2.1.1.4-Show Chemical or Natural Solutions
 ![image](https://user-images.githubusercontent.com/101708004/210090149-4ae03b3f-6dc5-488a-9534-3292c1f3c636.png)
-
 ### 2.1.1.5-Analyze Plant Type and Disease
 ![image](https://user-images.githubusercontent.com/101708004/210090166-17197a20-ae22-482d-9c0f-a29faff331e8.png)
-
 ### 2.1.1.6-Ask to an Agricultural Engineer
 ![image](https://user-images.githubusercontent.com/101708004/210090177-a7586611-ee9f-44e3-89b4-06a0ae7a7ce6.png)
-
 ### 2.1.1.7-Contribute to Data Labeling
 ![image](https://user-images.githubusercontent.com/101708004/210090190-4fc111ad-2b02-41f6-abfa-48c964b81177.png)
-
 ### 2.1.1.8- Check the Agricultural Weather Forecast
 ![image](https://user-images.githubusercontent.com/101708004/210090201-9612ffce-dc9e-4c9e-811d-3f566e8b4cff.png)
-
 ### 2.1.2 Class Diagram
 ### 2.1.3 Sequence Diagram
 ### 2.2 User Interface Design
-### 2.2.1. Profile Management
-### 2.2.2. Home Page
-### 2.2.3.
-### 2.2.4.
+### 2.2.1. Login Screen UI
+![image](https://user-images.githubusercontent.com/101708004/210091181-189238f9-df5c-47c1-8639-9a0bfaacbef2.png)
+### 2.2.2. Register Screen UI
+![image](https://user-images.githubusercontent.com/101708004/210091231-c54158e8-8c0f-4bd2-b076-f2019d779160.png)
+### 2.2.3. Home Page UI
+![image](https://user-images.githubusercontent.com/101708004/210091329-407f7469-aaec-4c04-b893-7bd982970a8e.png)
+### 2.2.4. Add and Take Photo UI
+![image](https://user-images.githubusercontent.com/101708004/210091381-0a0a8688-0239-4edb-9aad-34fa27becac1.png)
+### 2.2.5 Show Result Page UI
+![image](https://user-images.githubusercontent.com/101708004/210091519-3236a6d1-ef3f-4121-8c96-f9e092e25df2.png)
+### 2.2.6 Show Natural Solution UI
+![image](https://user-images.githubusercontent.com/101708004/210091567-2c448c1d-9fc7-4f43-96bf-db3428b02a7d.png)
+### 2.2.7 Show Chemical Solution and Find the Closest Pesticide Dealer UI
+![image](https://user-images.githubusercontent.com/101708004/210091700-42c7ba58-5ef8-4315-aabd-cbe53c180191.png)
+### 2.2.8 Ask to an Agricultural Engineer
+![image](https://user-images.githubusercontent.com/101708004/210091827-560f0e80-ed3c-4518-a36e-5e1a2ce9aebd.png)
 ## **3. Plant Recognition**
 ### 3.1 Introduction
 In the first stage, plant images are entered into the database with the reading camera. After the system reads the images, it goes to the preprocessing stage. After successfully completing the various pre-processing steps, he moves on to the training phase, where he will learn to identify the plant image. After various trainings are completed, the models are tested and the most correct working model is selected. Result, after the whole process has been successfully completed, the system will display the plant type and plant disease if any. 

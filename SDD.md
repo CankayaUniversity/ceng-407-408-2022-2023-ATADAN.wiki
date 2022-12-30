@@ -32,23 +32,69 @@ Those scenarios will be used to test every component of the system.
 The fulfillment of the conditions will be evaluated.
 ## **2. System Design**
 ### 2.1 Architectural Design
+### 2.1.1 Activity Diagram
+### 2.1.1.1 Login Activity Diagram
+![image](https://user-images.githubusercontent.com/101708004/210088750-637330ce-c32c-4c3b-9634-2a99cd2b2907.png)
 
-### 2.1.1. Problem Description
+### 2.1.1.2 Add and Take Photo Diagram
+![image](https://user-images.githubusercontent.com/101708004/210088757-fb55686b-7648-4da3-951e-105495c1b768.png)
 
-### 2.1.2 Technologies Used
-### 2.1.3 Data Flow Diagram
-### 2.1.4 Activity Diagram
-### 2.1.5 Class Diagram
-### 2.1.6 Sequence Diagram
+### 2.1.1.3 Find the Closest Pesticide Dealer
+![image](https://user-images.githubusercontent.com/101708004/210088767-89441b64-32f4-4a8b-9ed1-1b19e92955bb.png)
+
+### 2.1.1.4-Show Chemical or Natural Solutions
+![image](https://user-images.githubusercontent.com/101708004/210090149-4ae03b3f-6dc5-488a-9534-3292c1f3c636.png)
+
+### 2.1.1.5-Analyze Plant Type and Disease
+![image](https://user-images.githubusercontent.com/101708004/210090166-17197a20-ae22-482d-9c0f-a29faff331e8.png)
+
+### 2.1.1.6-Ask to an Agricultural Engineer
+![image](https://user-images.githubusercontent.com/101708004/210090177-a7586611-ee9f-44e3-89b4-06a0ae7a7ce6.png)
+
+### 2.1.1.7-Contribute to Data Labeling
+![image](https://user-images.githubusercontent.com/101708004/210090190-4fc111ad-2b02-41f6-abfa-48c964b81177.png)
+
+### 2.1.1.8- Check the Agricultural Weather Forecast
+![image](https://user-images.githubusercontent.com/101708004/210090201-9612ffce-dc9e-4c9e-811d-3f566e8b4cff.png)
+
+### 2.1.2 Class Diagram
+### 2.1.3 Sequence Diagram
 ### 2.2 User Interface Design
 ### 2.2.1. Profile Management
 ### 2.2.2. Home Page
 ### 2.2.3.
 ### 2.2.4.
-## **3. Use Case Realizations**
-### 3.1 Brief Description
-### 3.1.1. GUI Design
-### 3.1.2. QR Design
-### 3.1.3. Environment Editing
-### 3.1.4. Survey Design
-## **4. References**
+## **3. Plant Recognition**
+### 3.1 Introduction
+In the first stage, plant images are entered into the database with the reading camera. After the system reads the images, it goes to the preprocessing stage. After successfully completing the various pre-processing steps, he moves on to the training phase, where he will learn to identify the plant image. After various trainings are completed, the models are tested and the most correct working model is selected. Result, after the whole process has been successfully completed, the system will display the plant type and plant disease if any. 
+### 3.2 Datasets
+We need to consider every possibility that may occur in these datasets. We need to distribute all kinds of situations evenly. In this way, our model will give more reliable and more accurate results. As in every data set, there will be many missing and errors in the data set we will use. This is why the preprocessing steps are of great importance to our dataset. In supervised learning, datasets used for machine learning research assign labels to the data. A training set and a test set are created from the preprocessed data set. The ratio of training and test sets may vary according to the models to be created.
+### 3.3 Training dataset
+We use this dataset to train our model. It is a compilation of both diseased plant and healthy plant information. Since we will use it in education, it is important that the distribution of the data in these two knowledges is balanced. For this reason, they are often grouped by the same number of components or features. The training dataset is one of the most important components of future feature extraction for plant detection.
+![image](https://user-images.githubusercontent.com/101708004/210090460-84db7a65-f138-4046-834c-d8bf0ecbe94e.png)
+### 3.4 Testing dataset
+The test data set is the data that has not been used before in the training of the model to test the created model. The balanced distribution of the test data set is important for the accuracy of the test result.
+### 3.5 Training and classification
+### 3.5.1 OpenCV
+OpenCV is a huge open source library used for applications such as computer vision, machine learning, image processing, video analysis. It plays a very important role in real-time transactions. It contains hundreds of functions that support the capture, analysis and processing of visual information connected to a computer by webcams, video files or other types of devices, thanks to the OpenCV library.
+In this project, various analyzes will be made from the images of the plants and the diagnosis of plant species and diseases will be made with the openCV library. We will reach various information by processing the images using the openCV library in the same way in the diagnosis of plants taken with the camera.
+It has interfaces with OpenCV to C++, C, Python, Java and MATLAB, and the API for these interfaces can be found in the online documentation. OpenCV also supports Windows, Linux, Mac OS, iOS and Android.
+Deep learning algorithms, especially convolutional networks, have quickly become the preferred method for analyzing plant images. CNN is a deep learning algorithm used in image processing that takes images as input.
+Visuals passing through the Convolutional Layer, Pooling and Fully Connected layers are developed to the stage of entering the deep learning model by applying many different processes. When creating CNN models, we lose much less time in data preprocessing than machine learning algorithms, since we deal with unstructural data.
+![image](https://user-images.githubusercontent.com/101708004/210090734-3548ccf8-cdcd-4e77-acc9-a056931b3494.png)
+
+### 3.5.2 Convolutional Layer
+It is the first layer that handles the image in CNN. Images are matrices of pixels with certain values in them. In the convolution layer, a matrix filter smaller than the original image size hovers over the original image and thus aims to find certain features from the original images.
+![image](https://user-images.githubusercontent.com/101708004/210090778-e3c19a38-36c1-4d59-b082-94ea97dc6a04.png)
+
+### 3.5.3 ReLU
+It is a function that works as f(x) = max(0,x). It is used to prevent our model from learning negative values or failing to grasp some features due to these negative values.
+![image](https://user-images.githubusercontent.com/101708004/210090805-00b7bcee-ad57-445f-b179-4ad286fc4afa.png)
+
+### 3.5.4 Pooling
+It is applied to reduce dimensionality. By applying pooling, the required processing power is reduced and more important features are focused on instead of unnecessary features that are captured.
+![image](https://user-images.githubusercontent.com/101708004/210090832-6fb6ab67-f945-4a34-8631-7a13f1f5f045.png)
+
+### 3.5.5 Fully Connected Layer
+At the nodes in the layers, the features are kept and the learning process is entered by changing the weight and bias.
+![image](https://user-images.githubusercontent.com/101708004/210090872-3523db75-bd04-4871-89cc-2584815c9248.png)

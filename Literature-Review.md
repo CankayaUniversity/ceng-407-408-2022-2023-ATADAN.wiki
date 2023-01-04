@@ -1,5 +1,5 @@
 # 1.1 Abstract 
-Agriculture, which forms the basis of our diet, is becoming increasingly important for humanity. The quality of agriculture has an important place in our lives when the increasing human population, global warming, and diseases that occur in humans due to genetic and environmental factors are considered. In this literature review paper, we have benefited from x different conferences, journals, and articles such as Google Scholar search tool, IEEEXplore, and Springer. 
+Agriculture, which forms the basis of our diet, is becoming increasingly important for humanity. The quality of agriculture has an important place in our lives when the increasing human population, global warming, and diseases that occur in humans due to genetic and environmental factors are considered. In this literature review paper, we have benefited from x different conferences, journals, and articles such as the Google Scholar search tool, IEEEXplore, and Springer. 
 
 ### Keywords: Machine Learning, Image Procession, Plant Disease, Deep Learning, CNN, Classification 
 
@@ -39,7 +39,7 @@ The most accurate classification algorithms will be used in our mobile applicati
 ### 1.7.1 KNN Classifier 
 The KNN classifier method, used for regression and classification, is of great importance in our application. KNN performs plant phenotype clustering and filtering and we will use that algorithm. 
 
-_Pseudocode for kNN[4] _
+_Pseudocode for kNN[4]_
 
 `from sklearn.neighbors import KNeighborsClassifier  
 `from sklearn import metrics  
@@ -52,22 +52,15 @@ _Pseudocode for kNN[4] _
 ### 1.7.2 Support-Vector Machine 
 The purpose of the SVM method is an algorithm used to minimize classification error. It usually performs statistical classification and regression analysis. 
 
-Pseudocode for Support-Vector Machine_[5] _
+Pseudocode for Support-Vector Machine[5]
 
 `from sklearn.svm import SVC `
-
 `# Building a Support Vector Machine on train data `
-
 `svc_model = SVC(C= .1, kernel='linear', gamma= 1) `
-
 `svc_model.fit(X_train, y_train) `
-
 `prediction = svc_model .predict(X_test) `
-
 `# check the accuracy on the training set `
-
 `print(svc_model.score(X_train, y_train)) `
-
 `print(svc_model.score(X_test, y_test)) `
 
 1.7.3 Decision Trees 

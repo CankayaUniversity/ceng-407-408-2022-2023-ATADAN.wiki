@@ -73,6 +73,7 @@ Minimum system requirements: above 4-gb ram, 1.6 GHz Quad-Core ARM Cortex, Andro
 
 1. ### 1.2.3.10 Check the Agricultural Weather Forecast
 ![image](https://user-images.githubusercontent.com/101708004/209989156-930bcbfa-b124-47de-9a87-8e8a9a0813c5.png)
+![image](https://user-images.githubusercontent.com/101708004/210638571-eddf0906-feea-4463-8bd6-6291258e7543.png)
 
 
 ## 1.3 Software System Attributes

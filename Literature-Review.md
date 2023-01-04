@@ -49,7 +49,7 @@ _Pseudocode for kNN[4]_
 ### 1.7.2 Support-Vector Machine 
 The purpose of the SVM method is an algorithm used to minimize classification error. It usually performs statistical classification and regression analysis. 
 
-Pseudocode for Support-Vector Machine[5]
+_Pseudocode for Support-Vector Machine[5]_
 
 > from sklearn.svm import SVC 
 > #Building a Support Vector Machine on train data 
@@ -72,7 +72,7 @@ The Decision tree algorithm is an algorithm that allows us to arrive at a probab
 `else { `
 `below the new branch add subtree DT(Instances_v,Target_feature, Features - {A}) } } } `
 
-_Fig. Pseudo-code for building a decision tree [6] _
+_Fig. Pseudo-code for building a decision tree [6]_
 
 ### 1.7.4 Convolutional Neural Networks (CNN) 
 Convolutional neural networks (CNN) are widely used in deep learning to solve various computer vision problems. There are several CNN architectures and each has a unique effect. Some pre-trained models trained on more than 1 million native photos in the dataset are still viable today. As a result, the weights of these previously taught models can be used in structures. Alternative architectures will be designed in such a way that they do not affect the weights or deviations of visual information, which may change according to plant diseases. Convolutional neural networks have entered critical attention in recent times as they've proven able of outperforming former records in image recognition challenges. utmost noticeable is the work by Krizhevsky, Sutskever, and Hinton(2012), who in 2012 set the record in the ImageNet Large Scale Visual Recognition Challenge_[7]_ with a periphery of 10.9 compared to the alternate-stylish entry. 

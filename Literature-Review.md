@@ -8,11 +8,13 @@ Based on the information we received from the Turkish Journal of Agriculture and
 
 It is very difficult to monitor plant diseases manually. It requires a tremendous amount of work, and expertise in plant diseases, and also requires excessive processing time. Hence, image processing is used for the detection of plant diseases. Disease detection involves the steps like image acquisition, image pre-processing, image segmentation, feature extraction, and classification.[2] 
 
-1.3 Image Acquisition Our main goal in developing this application is to give the user access to our dataset. The user will be able to upload a leaf-based photo of his own plant to the system at the same time using a camera, tablet, phone, or computer. To make the next user more efficient, the user's added images will be preserved in the system's image database. 
+# 1.3 Image Acquisition 
+Our main goal in developing this application is to give the user access to our dataset. The user will be able to upload a leaf-based photo of his own plant to the system at the same time using a camera, tablet, phone, or computer. To make the next user more efficient, the user's added images will be preserved in the system's image database. 
 
-1.4 Image Pre-Processing & Segmentation In this process, the image must go through some methods to reach the required efficiency. This process is a basic process that we will consider using our application efficiently. Algorithms are to be used at this stage.  
+# 1.4 Image Pre-Processing & Segmentation 
+In this process, the image must go through some methods to reach the required efficiency. This process is a basic process that we will consider using our application efficiently. Algorithms are to be used at this stage.  
 
-• Otsu's Algorithm  
+#### _• Otsu's Algorithm  _
 
 a. According to the threshold, Separate pixels into two clusters  
 

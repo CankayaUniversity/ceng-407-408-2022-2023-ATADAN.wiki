@@ -17,11 +17,8 @@ In this process, the image must go through some methods to reach the required ef
 #### • Otsu's Algorithm
 
 > a. According to the threshold, Separate pixels into two clusters 
-
 > b. Then find the mean of each cluster. 
-
 > c. Square the difference between the means.
-
 > d. Multiply the number of pixels in one cluster times the number in the other _[3]_
 
 • K-means clustering After this algorithm our image will be more efficient. 
@@ -41,13 +38,13 @@ The KNN classifier method, used for regression and classification, is of great i
 
 _Pseudocode for kNN[4]_
 
-`from sklearn.neighbors import KNeighborsClassifier  
-`from sklearn import metrics  
-`#Train Model and Predict  
-`k = 3 
-`neigh = KNeighborsClassifier(n_neighbors = k).fit(X_train,y_train)  
-`Pred_y = neigh.predict(X_test)  
-`print("Accuracy of model at K=3 is",metrics.accuracy_score(y_test, Pred_y)) `
+> from sklearn.neighbors import KNeighborsClassifier  
+> from sklearn import metrics  
+> #Train Model and Predict  
+> k = 3 
+> neigh = KNeighborsClassifier(n_neighbors = k).fit(X_train,y_train)  
+> Pred_y = neigh.predict(X_test)  
+> print("Accuracy of model at K=3 is",metrics.accuracy_score(y_test, Pred_y))
 
 ### 1.7.2 Support-Vector Machine 
 The purpose of the SVM method is an algorithm used to minimize classification error. It usually performs statistical classification and regression analysis. 

@@ -16,48 +16,41 @@ In this process, the image must go through some methods to reach the required ef
 
 #### • Otsu's Algorithm
 
-> `_a. According to the threshold, Separate pixels into two clusters  _`
+> a. According to the threshold, Separate pixels into two clusters 
 
-> `_b. Then find the mean of each cluster.  _`
+> b. Then find the mean of each cluster. 
 
-> `_c. Square the difference between the means.  _`
+> c. Square the difference between the means.
 
-> `_d. Multiply the number of pixels in one cluster times the number in the other [otsualgo] _`
+> d. Multiply the number of pixels in one cluster times the number in the other [otsualgo]
 
 • K-means clustering After this algorithm our image will be more efficient. 
 
-1.5 Data Pre-Process There are some algorithms that try to make the data smooth by putting our incoming data into some methods before creating the model. Among the ways, we will use are Outlier detection, Missing value, Scaling, and Standardize. Since we want to create an instance-based model, scaling and standardized methods are of great importance to us. 
+# 1.5 Data Pre-Process 
+There are some algorithms that try to make the data smooth by putting our incoming data into some methods before creating the model. Among the ways, we will use Outlier detection, Missing value, Scaling, and Standardize. Since we want to create an instance-based model, scaling and standardized methods are of great importance to us. 
 
-1.6 Classification After the feature extraction phase, we will use image classification to identify the disease. Our artificial intelligence will be ready through the model we have created to identify plant diseases. 
+# 1.6 Classification 
+After the feature extraction phase, we will use image classification to identify the disease. Our artificial intelligence will be ready through the model we have created to identify plant diseases. 
 
 The most accurate classification algorithms will be used in our mobile application. For this, the classification method that gives the most accurate result will be decided according to the determined data. 
 
-1.7 The Classification Techniques That We Will Planned to Use 
+# 1.7 The Classification Techniques That We Will Planned to Use 
 
-1.7.1 KNN Classifier The K-nn classifier method, used for regression and classification, is of great importance in our application. K-nn performs plant phenotype clustering and filtering and we will use that algorithm. 
+### 1.7.1 KNN Classifier 
+The KNN classifier method, used for regression and classification, is of great importance in our application. KNN performs plant phenotype clustering and filtering and we will use that algorithm. 
 
-Pseudocode for kNN[*knncode] 
+_Pseudocode for kNN[*knncode] _
 
 `from sklearn.neighbors import KNeighborsClassifier  
-`
-
 `from sklearn import metrics  
-`
-
 `#Train Model and Predict  
-`
-
 `k = 3 
-`
 `neigh = KNeighborsClassifier(n_neighbors = k).fit(X_train,y_train)  
-`
-
 `Pred_y = neigh.predict(X_test)  
-`
-
 `print("Accuracy of model at K=3 is",metrics.accuracy_score(y_test, Pred_y)) `
 
-1.7.2 Support-Vector Machine The purpose of the SVM method is an algorithm used to minimize classification error. It usually performs statistical classification and regression analysis. 
+### 1.7.2 Support-Vector Machine 
+The purpose of the SVM method is an algorithm used to minimize classification error. It usually performs statistical classification and regression analysis. 
 
 Pseudocode for Support-Vector Machine[*SVM] 
 

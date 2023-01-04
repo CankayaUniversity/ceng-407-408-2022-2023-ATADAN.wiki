@@ -75,7 +75,7 @@ The Decision tree algorithm is an algorithm that allows us to arrive at a probab
 _Fig. Pseudo-code for building a decision tree [6]_
 
 ### 1.7.4 Convolutional Neural Networks (CNN) 
-Convolutional neural networks (CNN) are widely used in deep learning to solve various computer vision problems. There are several CNN architectures and each has a unique effect. Some pre-trained models trained on more than 1 million native photos in the dataset are still viable today. As a result, the weights of these previously taught models can be used in structures. Alternative architectures will be designed in such a way that they do not affect the weights or deviations of visual information, which may change according to plant diseases. Convolutional neural networks have entered critical attention in recent times as they've proven able of outperforming former records in image recognition challenges. utmost noticeable is the work by Krizhevsky, Sutskever, and Hinton(2012), who in 2012 set the record in the ImageNet Large Scale Visual Recognition Challenge_[7]_ with a periphery of 10.9 compared to the alternate-stylish entry. 
+Convolutional neural networks (CNN) are widely used in deep learning to solve various computer vision problems. There are several CNN architectures and each has a unique effect. Some pre-trained models trained on more than 1 million native photos in the dataset are still viable today. As a result, the weights of these previously taught models can be used in structures. Alternative architectures will be designed in such a way that they do not affect the weights or deviations of visual information, which may change according to plant diseases. Convolutional neural networks have entered critical attention in recent times as they've proven able of outperforming former records in image recognition challenges. utmost noticeable is the work by Krizhevsky, Sutskever, and Hinton(2012), who in 2012 set the record in the ImageNet Large Scale Visual Recognition Challenge _[7]_ with a periphery of 10.9 compared to the alternate-stylish entry. 
 
 Pooling returns the form of restatement invariance _[8]_; works singly on each depth slice of the input and resizes it spatially. Lapping pooling is usefully enforced to reduce overfitting. Also, to reduce overfitting, a drop subcaste _[9]_ is used on the first two completely clicked layers. still, the strike is that it increases the training time by 2- 3 times compared to a standard neural network with the same armature _[10]_. Bayesian optimization trials also proved that ReLUs and release have a community effect, which means they're profitable when used together _[11]_. 
 
@@ -89,10 +89,10 @@ The advance of CNNs refers to their ability to learn rich mid-level image repres
 
 • _Plantix_ Upload a picture of the impacted plant to the app. The app will automatically detect the illness and provide you with all relevant information on the illness and its treatment (biologically and chemically). By providing information on how to grow a new crop, the app also helps. Calculating how much fertilizer to use also helps. In general, farmers can benefit from using it. APK is accessible for Android, but not on iPhone yet. [15] 
 
-• _Pasific & Pests Pathogens  _
+• _Pasific & Pests Pathogens_
 This app asks the farmer questions regarding the crop that has been afflicted with pests. It is whittled down after a series of inquiries until the ideal match is discovered. The app's offered photographs may then be compared to the crop that has been infected. The Australian Center for International Agricultural Research, or ACIAR, is a sponsor of the Pests and Pathogens of the Pacific application. It is available for iPhone or Android download.[16] 
 
-• _Blossom - Plant Identification _
+• _Blossom - Plant Identification_
 Identify plants, flowers, succulents, and trees by photo and get how-tos and useful plant care tips. 
 Features: accurate plant recognition, plant disease identification, virtual care assistant (chatbot), garden for edible plants, botanist hotline, plant care reminders, personal plant collection, customized water calculator, useful information and smart tips, green blog, notes, light meter. [17] 
  

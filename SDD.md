@@ -45,7 +45,6 @@ The fulfillment of the conditions will be evaluated.
 ![image](https://user-images.githubusercontent.com/101708004/210090190-4fc111ad-2b02-41f6-abfa-48c964b81177.png)
 ### 2.1.1.8- Check the Agricultural Weather Forecast
 ![image](https://user-images.githubusercontent.com/101708004/210090201-9612ffce-dc9e-4c9e-811d-3f566e8b4cff.png)
-## 2.1.2 Class Diagram
 ## 2.1.3 Sequence Diagram
 ### 2.1.3.1 Login Sequence Diagram
 ![Untitled-Page-1](https://user-images.githubusercontent.com/64708829/210114488-9006743e-96b9-4506-b075-ba6bbb89f6bb.png)

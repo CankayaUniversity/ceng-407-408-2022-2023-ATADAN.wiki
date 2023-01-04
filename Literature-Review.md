@@ -14,15 +14,15 @@ Our main goal in developing this application is to give the user access to our d
 # 1.4 Image Pre-Processing & Segmentation 
 In this process, the image must go through some methods to reach the required efficiency. This process is a basic process that we will consider using our application efficiently. Algorithms are to be used at this stage.  
 
-#### _• Otsu's Algorithm  _
+#### • Otsu's Algorithm
 
-a. According to the threshold, Separate pixels into two clusters  
+> `_a. According to the threshold, Separate pixels into two clusters  _`
 
-b. Then find the mean of each cluster.  
+> `_b. Then find the mean of each cluster.  _`
 
-c. Square the difference between the means.  
+> `_c. Square the difference between the means.  _`
 
-d. Multiply the number of pixels in one cluster times the number in the other [otsualgo] 
+> `_d. Multiply the number of pixels in one cluster times the number in the other [otsualgo] _`
 
 • K-means clustering After this algorithm our image will be more efficient. 
 

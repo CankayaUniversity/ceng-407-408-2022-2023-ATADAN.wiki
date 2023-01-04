@@ -80,38 +80,37 @@ Pseudocode for Support-Vector Machine[*SVM]
 
 `{ Find the features A that maximizes the goodness measure Make A the decision feature for the current node for each possible value v of A { add a new branch below node testing for A = v Instances_v:= subset of Instances with A = v if Instances_v is empty then add a leaf with label the most common value of Target_feature in Instances; else { below the new branch add subtree DT(Instances_v,Target_feature, Features - {A}) } } }  `
 
-Fig. Pseudo-code for building a decision tree [5] 
+_Fig. Pseudo-code for building a decision tree [5] _
 
-1.7.4 Convolutional Neural Networks (CNN) 
+### 1.7.4 Convolutional Neural Networks (CNN) 
 Convolutional neural networks (CNN) are widely used in deep learning to solve various computer vision problems. There are several CNN architectures and each has a unique effect. Some pre-trained models trained on more than 1 million native photos in the dataset are still viable today. As a result, the weights of these previously taught models can be used in structures. Alternative architectures will be designed in such a way that they do not affect the weights or deviations of visual information, which may change according to plant diseases. Convolutional neural networks have entered critical attention in recent times as they've proven able of outperforming former records in image recognition challenges. utmost noticeable is the work by Krizhevsky, Sutskever, and Hinton(2012), who in 2012 set the record in the ImageNet Large Scale Visual Recognition Challenge[*] with a periphery of 10.9 compared to the alternate-stylish entry. 
 
 Pooling returns the form of restatement invariance[ * 2]; works singly on each depth slice of the input and resizes it spatially. Lapping pooling is usefully enforced to reduce overfitting. Also, to reduce overfitting, a drop subcaste[* 3] is used on the first two completely clicked layers. still, the strike is that it increases the training time by 2- 3 times compared to a standard neural network with the same armature[ * 4]. Bayesian optimization trials also proved that ReLUs and release have a community effect, which means they're profitable when used together[ * 5]. 
 
 The advance of CNNs refers to their ability to learn rich mid-level image representations as opposed to hand-designed low-level features used in other image classification methods [*6]. 
 
-1.8 Related Works  
+# 1.8 Related Works  
 
-• Agrio App program called Agrio uses artificial intelligence to identify plant diseases. The app delivers correct information about herbal illness therapy after using user-uploaded photos to match data from the app's database. [*x] 
+• _Agrio App_ program called Agrio uses artificial intelligence to identify plant diseases. The app delivers correct information about herbal illness therapy after using user-uploaded photos to match data from the app's database. [*x] 
 
-• CropsAl There are presently just a few goods that this app supports, but more are planned in the future. Use the camera on your phone to take pictures of the infected crop, then upload them to CropsAI. With the use of artificial intelligence, the app will provide you with the finest guidance for treating plant problems. [*x+1] 
+• _CropsAl_ There are presently just a few goods that this app supports, but more are planned in the future. Use the camera on your phone to take pictures of the infected crop, then upload them to CropsAI. With the use of artificial intelligence, the app will provide you with the finest guidance for treating plant problems. [*x+1] 
 
-• Plantix Upload a picture of the impacted plant to the app. The app will automatically detect the illness and provide you with all relevant information on the illness and its treatment (biologically and chemically). By providing information on how to grow a new crop, the app also helps. Calculating how much fertilizer to use also helps. In general, farmers can benefit from using it. APK is accessible for Android, but not on iPhone yet. [*x+2] 
+• _Plantix_ Upload a picture of the impacted plant to the app. The app will automatically detect the illness and provide you with all relevant information on the illness and its treatment (biologically and chemically). By providing information on how to grow a new crop, the app also helps. Calculating how much fertilizer to use also helps. In general, farmers can benefit from using it. APK is accessible for Android, but not on iPhone yet. [*x+2] 
 
-• Pasific & Pests Pathogens  
-
+• _Pasific & Pests Pathogens  _
 This app asks the farmer questions regarding the crop that has been afflicted with pests. It is whittled down after a series of inquiries until the ideal match is discovered. The app's offered photographs may then be compared to the crop that has been infected. The Australian Center for International Agricultural Research, or ACIAR, is a sponsor of the Pests and Pathogens of the Pacific application. It is available for iPhone or Android download.[*x+3] 
 
-• Blossom - Plant Identification 
+• _Blossom - Plant Identification _
 Identify plants, flowers, succulents, and trees by photo and get how-tos and useful plant care tips. 
 Features: accurate plant recognition, plant disease identification, virtual care assistant (chatbot), garden for edible plants, botanist hotline, plant care reminders, personal plant collection, customized water calculator, useful information and smart tips, green blog, notes, light meter. [*x+4] 
  
 
-1.9 Conclusion  
+# 1.9 Conclusion  
 
 The methods and algorithms we have described above will be used in the most appropriate way according to the data we have and the model creation process will be started.  
 
  
-References  
+# References  
 [1]- Tarim ve Orman Dergisi. Türk Tarım Orman Dergisi. (n.d.). Retrieved November 12, 2022, from http://www.turktarim.gov.tr/Haber/145/iklim-degisikligi-bitki-hastaliklarinin-artmasina-neden-oluyor 
 
 [2introduction_end] - A. B. Patil, Sachin D. Khirade, Plant Disease Detection Using Image Processing, 2015 International Conference on Computing Communication Control and Automation, https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7155951 

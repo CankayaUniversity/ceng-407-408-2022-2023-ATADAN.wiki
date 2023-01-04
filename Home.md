@@ -19,3 +19,6 @@ Dr. Öğr. Üyesi Gül TOKDEMİR
 
 ## SDD
 [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/wiki/SDD)
+
+## LR
+[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/wiki/Literature-Review)

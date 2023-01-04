@@ -60,7 +60,7 @@ _Pseudocode for Support-Vector Machine[5]_
 > print(svc_model.score(X_train, y_train)) 
 > print(svc_model.score(X_test, y_test)) 
 
-1.7.3 Decision Trees 
+### 1.7.3 Decision Trees 
 The Decision tree algorithm is an algorithm that allows us to arrive at a probabilistic result. The reason why we think of using this algorithm is to act according to the possibility of reaching the direct result since it is a Leaf-based application. Also, it has a fast prediction.
  
 `DT(Instances,Target_feature,Features) `

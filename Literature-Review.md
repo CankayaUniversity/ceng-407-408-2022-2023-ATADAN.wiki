@@ -52,25 +52,25 @@ The purpose of the SVM method is an algorithm used to minimize classification er
 Pseudocode for Support-Vector Machine[5]
 
 > from sklearn.svm import SVC 
-> # Building a Support Vector Machine on train data 
+> #Building a Support Vector Machine on train data 
 > svc_model = SVC(C= .1, kernel='linear', gamma= 1) 
 > svc_model.fit(X_train, y_train) 
 > prediction = svc_model .predict(X_test) 
-> # check the accuracy on the training set 
+> #check the accuracy on the training set 
 > print(svc_model.score(X_train, y_train)) 
 > print(svc_model.score(X_test, y_test)) 
 
 1.7.3 Decision Trees 
 The Decision tree algorithm is an algorithm that allows us to arrive at a probabilistic result. The reason why we think of using this algorithm is to act according to the possibility of reaching the direct result since it is a Leaf-based application. Also, it has a fast prediction.
  
-> DT(Instances,Target_feature,Features) 
-> If all instances at the current node belong to the same category then create a leaf node of the corresponding class  
-> else 
-> { Find the features A that maximizes the goodness measure 
-> Make A the decision feature for the current node for each possible value v of A {
-> > add a new branch below node testing for A = v Instances_v:= subset of Instances with A = v if Instances_v is empty then add a leaf with label the most common value of Target_feature in Instances; 
-> else { 
-> > below the new branch add subtree DT(Instances_v,Target_feature, Features - {A}) } } } 
+`DT(Instances,Target_feature,Features) `
+`If all instances at the current node belong to the same category then create a leaf node of the corresponding class  `
+`else `
+`{ Find the features A that maximizes the goodness measure `
+`Make A the decision feature for the current node for each possible value v of A {`
+`add a new branch below node testing for A = v Instances_v:= subset of Instances with A = v if Instances_v is empty then add a leaf with label the most common value of Target_feature in Instances; `
+`else { `
+`below the new branch add subtree DT(Instances_v,Target_feature, Features - {A}) } } } `
 
 _Fig. Pseudo-code for building a decision tree [6] _
 

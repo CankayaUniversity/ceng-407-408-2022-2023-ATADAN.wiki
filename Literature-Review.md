@@ -65,7 +65,7 @@ The Decision tree algorithm is an algorithm that allows us to arrive at a probab
  
 `DT(Instances,Target_feature,Features) `
 `If all instances at the current node belong to the same category then create a leaf node of the corresponding class  `
-`else `
+`else ` 
 `{ Find the features A that maximizes the goodness measure `
 `Make A the decision feature for the current node for each possible value v of A {`
 `add a new branch below node testing for A = v Instances_v:= subset of Instances with A = v if Instances_v is empty then add a leaf with label the most common value of Target_feature in Instances; `

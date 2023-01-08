@@ -87,7 +87,7 @@ We use this dataset to train our model. It is a compilation of both diseased pla
 ### 3.4 Testing dataset
 The test data set is the data that has not been used before in the training of the model to test the created model. The balanced distribution of the test data set is important for the accuracy of the test result.
 ### 3.5 Training and classification
-### 3.5.1 OpenCV
+### 3.5.1 OpenCV 
 OpenCV is a huge open-source library used for applications such as computer vision, machine learning, image processing, and video analysis. It plays a very important role in real-time transactions. It contains hundreds of functions that support the capture, analysis, and processing of visual information connected to a computer by webcams, video files, or other devices, thanks to the OpenCV library.
 In this project, various analyzes will be made from the images of the plants and the diagnosis of plant species and diseases will be made with the OpenCV library. We will reach various information by processing the images using the OpenCV library in the same way in the diagnosis of plants taken with the camera.
 It has interfaces with OpenCV to C++, C, Python, Java, and MATLAB, and the API for these interfaces can be found in the online documentation. OpenCV also supports Windows, Linux, Mac OS, iOS, and Android.

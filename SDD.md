@@ -76,6 +76,11 @@ The fulfillment of the conditions will be evaluated.
 ![image](https://user-images.githubusercontent.com/101708004/210091700-42c7ba58-5ef8-4315-aabd-cbe53c180191.png)
 ### 2.2.8 Ask to an Agricultural Engineer
 ![image](https://user-images.githubusercontent.com/101708004/210091827-560f0e80-ed3c-4518-a36e-5e1a2ce9aebd.png)
+## 2.3 Hardware
+### 2.3.1 Architecture of a Cloud Based Image Classification System
+![image](https://user-images.githubusercontent.com/117853129/213302597-1a9d1bff-6166-4ce0-80d1-942f14ffc71a.png)
+### 2.3.2 Class Diagram
+![image](https://user-images.githubusercontent.com/117853129/213302799-1b4d7936-c361-400c-88f8-ff5e8fd8c7b6.png)
 ## **3. Plant Recognition**
 ### 3.1 Introduction
 In the first stage, plant images are entered into the database with the reading camera. After the system reads the images, it goes to the preprocessing stage. After successfully completing the various pre-processing steps, he moves on to the training phase, where he will learn to identify the plant image. After various pieces of training are completed, the models are tested and the most correct working model is selected. The result, after the whole process has been successfully completed, the system will display the plant type and plant disease if any. 

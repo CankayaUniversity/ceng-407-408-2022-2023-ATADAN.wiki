@@ -135,8 +135,8 @@ href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
    Name="annotation text"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="header"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="footer"/>
+  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
+   UnhideWhenUsed="true" Name="footer"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="index heading"/>
   <w:LsdException Locked="false" Priority="35" SemiHidden="true"
@@ -153,8 +153,8 @@ href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
    Name="annotation reference"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="line number"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="page number"/>
+  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
+   UnhideWhenUsed="true" Name="page number"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="endnote reference"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
@@ -202,8 +202,8 @@ href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
    Name="Signature"/>
   <w:LsdException Locked="false" Priority="1" SemiHidden="true"
    UnhideWhenUsed="true" Name="Default Paragraph Font"/>
-  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
-   Name="Body Text"/>
+  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Body Text"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Body Text Indent"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
@@ -375,7 +375,7 @@ href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
    Name="Table Web 3"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Balloon Text"/>
-  <w:LsdException Locked="false" Priority="39" Name="Table Grid"/>
+  <w:LsdException Locked="false" Priority="59" Name="Table Grid"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Table Theme"/>
   <w:LsdException Locked="false" SemiHidden="true" Name="Placeholder Text"/>
@@ -643,6 +643,13 @@ href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
 <!--
  /* Font Definitions */
  @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;
+	mso-font-charset:2;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:0 268435456 0 0 -2147483648 0;}
+@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
 	mso-font-charset:0;
@@ -656,6 +663,13 @@ href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
 	mso-font-signature:-469750017 -1073732485 9 0 511 0;}
+@font-face
+	{font-family:"Segoe UI Symbol";
+	panose-1:2 11 5 2 4 2 4 2 2 3;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:-2147483165 302055407 262144 0 1 0;}
 @font-face
 	{font-family:Times-Roman;
 	mso-font-alt:"Times New Roman";
@@ -699,7 +713,7 @@ h1
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:1;
-	mso-list:l1 level1 lfo1;
+	mso-list:l5 level1 lfo6;
 	font-size:16.0pt;
 	mso-bidi-font-size:11.0pt;
 	font-family:"Arial",sans-serif;
@@ -722,7 +736,7 @@ h2
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:2;
-	mso-list:l1 level2 lfo1;
+	mso-list:l5 level2 lfo6;
 	font-size:14.0pt;
 	mso-bidi-font-size:11.0pt;
 	font-family:"Arial",sans-serif;
@@ -744,7 +758,7 @@ h3
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:3;
-	mso-list:l1 level3 lfo1;
+	mso-list:l5 level3 lfo6;
 	font-size:13.0pt;
 	mso-bidi-font-size:11.0pt;
 	font-family:"Arial",sans-serif;
@@ -766,7 +780,7 @@ h4
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:4;
-	mso-list:l1 level4 lfo1;
+	mso-list:l5 level4 lfo6;
 	font-size:14.0pt;
 	mso-bidi-font-size:11.0pt;
 	font-family:"Times New Roman",serif;
@@ -810,6 +824,46 @@ p.MsoToc3, li.MsoToc3, div.MsoToc3
 	margin-bottom:0cm;
 	margin-left:24.0pt;
 	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-language:TR;}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{mso-style-priority:99;
+	mso-style-link:"Header Char";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	tab-stops:center 234.0pt right 468.0pt;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;}
+p.MsoFooter, li.MsoFooter, div.MsoFooter
+	{mso-style-unhide:no;
+	mso-style-link:"Footer Char";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	tab-stops:center 8.0cm right 16.0cm;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-language:TR;}
+p.MsoBodyText, li.MsoBodyText, div.MsoBodyText
+	{mso-style-unhide:no;
+	mso-style-link:"Body Text Char";
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:6.0pt;
+	margin-left:0cm;
 	mso-pagination:widow-orphan;
 	font-size:12.0pt;
 	font-family:"Times New Roman",serif;
@@ -951,6 +1005,32 @@ span.Heading4Char
 	color:black;
 	font-weight:bold;
 	mso-bidi-font-weight:normal;}
+span.BodyTextChar
+	{mso-style-name:"Body Text Char";
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Body Text";
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-fareast-language:TR;}
+span.FooterChar
+	{mso-style-name:"Footer Char";
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:Footer;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-fareast-language:TR;}
 p.tableNormalChar, li.tableNormalChar, div.tableNormalChar
 	{mso-style-name:"table Normal Char";
 	mso-style-update:auto;
@@ -968,6 +1048,12 @@ p.tableNormalChar, li.tableNormalChar, div.tableNormalChar
 span.rynqvb
 	{mso-style-name:rynqvb;
 	mso-style-unhide:no;}
+span.HeaderChar
+	{mso-style-name:"Header Char";
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:Header;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
@@ -985,7 +1071,7 @@ span.rynqvb
 	margin-bottom:8.0pt;
 	line-height:107%;}
 @page WordSection1
-	{size:612.0pt 792.0pt;
+	{size:595.3pt 841.9pt;
 	margin:72.0pt 72.0pt 72.0pt 72.0pt;
 	mso-header-margin:36.0pt;
 	mso-footer-margin:36.0pt;
@@ -994,48 +1080,732 @@ div.WordSection1
 	{page:WordSection1;}
  /* List Definitions */
  @list l0
+	{mso-list-id:592787147;
+	mso-list-type:hybrid;
+	mso-list-template-ids:2079719826 -1121828158 -1962250022 -211402090 -319015050 986996262 1474579580 -1438198616 -349546708 -2056746662;}
+@list l0:level1
+	{mso-level-text:"\[%1\]";
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l0:level2
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%2;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l0:level3
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%3;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l0:level4
+	{mso-level-text:%4;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l0:level5
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%5;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l0:level6
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%6;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l0:level7
+	{mso-level-text:%7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l0:level8
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%8;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l0:level9
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%9;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	mso-hansi-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l1
+	{mso-list-id:613557096;
+	mso-list-template-ids:-367210192;}
+@list l1:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:18.0pt;
+	mso-level-number-position:left;
+	margin-left:18.0pt;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:72.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:108.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:144.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l1:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:180.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:216.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:252.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l1:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:288.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l1:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:324.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l2
 	{mso-list-id:949435052;
 	mso-list-type:hybrid;
 	mso-list-template-ids:1234447246 880308132 69140505 69140507 69140495 69140505 69140507 69140495 69140505 69140507;}
-@list l0:level1
+@list l2:level1
 	{mso-level-text:"\[%1\] ";
 	mso-level-tab-stop:36.0pt;
 	mso-level-number-position:left;
 	text-indent:-18.0pt;}
-@list l0:level2
+@list l2:level2
 	{mso-level-number-format:alpha-lower;
 	mso-level-tab-stop:72.0pt;
 	mso-level-number-position:left;
 	text-indent:-18.0pt;}
-@list l0:level3
+@list l2:level3
 	{mso-level-number-format:roman-lower;
 	mso-level-tab-stop:108.0pt;
 	mso-level-number-position:right;
 	text-indent:-9.0pt;}
-@list l0:level5
+@list l2:level4
+	{mso-level-tab-stop:144.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l2:level5
 	{mso-level-number-format:alpha-lower;
 	mso-level-tab-stop:180.0pt;
 	mso-level-number-position:left;
 	text-indent:-18.0pt;}
-@list l0:level6
+@list l2:level6
 	{mso-level-number-format:roman-lower;
 	mso-level-tab-stop:216.0pt;
 	mso-level-number-position:right;
 	text-indent:-9.0pt;}
-@list l0:level8
+@list l2:level7
+	{mso-level-tab-stop:252.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l2:level8
 	{mso-level-number-format:alpha-lower;
 	mso-level-tab-stop:288.0pt;
 	mso-level-number-position:left;
 	text-indent:-18.0pt;}
-@list l0:level9
+@list l2:level9
 	{mso-level-number-format:roman-lower;
 	mso-level-tab-stop:324.0pt;
 	mso-level-number-position:right;
 	text-indent:-9.0pt;}
-@list l1
+@list l3
+	{mso-list-id:1248926936;
+	mso-list-template-ids:-1607018938;}
+@list l3:level1
+	{mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:1.0cm;
+	text-indent:0cm;
+	mso-ansi-font-size:16.0pt;
+	mso-bidi-font-size:16.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l3:level2
+	{mso-level-text:"%1\.%2";
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:64.95pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l3:level3
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%3;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:54.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l3:level4
+	{mso-level-text:%4;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:90.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l3:level5
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%5;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:126.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l3:level6
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%6;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:162.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l3:level7
+	{mso-level-text:%7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:198.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l3:level8
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%8;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:234.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l3:level9
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%9;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:270.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4
+	{mso-list-id:1488327232;
+	mso-list-template-ids:-1415391574;}
+@list l4:level1
+	{mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:1.0cm;
+	text-indent:0cm;
+	mso-ansi-font-size:16.0pt;
+	mso-bidi-font-size:16.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4:level2
+	{mso-level-text:"%1\.%2";
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:64.95pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4:level3
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%3;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:54.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4:level4
+	{mso-level-text:%4;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:90.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4:level5
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%5;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:126.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4:level6
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%6;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:162.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4:level7
+	{mso-level-text:%7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:198.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4:level8
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%8;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:234.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l4:level9
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%9;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:270.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l5
 	{mso-list-id:1609658673;
 	mso-list-template-ids:-962026052;}
-@list l1:level1
+@list l5:level1
 	{mso-level-style-link:"Heading 1";
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
@@ -1056,7 +1826,7 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l1:level2
+@list l5:level2
 	{mso-level-style-link:"Heading 2";
 	mso-level-text:"%1\.%2";
 	mso-level-tab-stop:none;
@@ -1078,7 +1848,7 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l1:level3
+@list l5:level3
 	{mso-level-style-link:"Heading 3";
 	mso-level-text:"%1\.%2\.%3";
 	mso-level-tab-stop:none;
@@ -1100,7 +1870,7 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l1:level4
+@list l5:level4
 	{mso-level-style-link:"Heading 4";
 	mso-level-text:"%1\.%2\.%3\.%4";
 	mso-level-tab-stop:none;
@@ -1121,7 +1891,7 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l1:level5
+@list l5:level5
 	{mso-level-number-format:alpha-lower;
 	mso-level-text:%5;
 	mso-level-tab-stop:none;
@@ -1142,7 +1912,7 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l1:level6
+@list l5:level6
 	{mso-level-number-format:roman-lower;
 	mso-level-text:%6;
 	mso-level-tab-stop:none;
@@ -1163,7 +1933,7 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l1:level7
+@list l5:level7
 	{mso-level-text:%7;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
@@ -1183,7 +1953,7 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l1:level8
+@list l5:level8
 	{mso-level-number-format:alpha-lower;
 	mso-level-text:%8;
 	mso-level-tab-stop:none;
@@ -1204,7 +1974,7 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l1:level9
+@list l5:level9
 	{mso-level-number-format:roman-lower;
 	mso-level-text:%9;
 	mso-level-tab-stop:none;
@@ -1225,18 +1995,448 @@ div.WordSection1
 	text-decoration:none;
 	text-line-through:none;
 	vertical-align:baseline;}
-@list l2
+@list l6
 	{mso-list-id:1648054262;
 	mso-list-type:hybrid;
 	mso-list-template-ids:-1442523524 69140481 69140483 69140485 69140481 69140483 69140485 69140481 69140483 69140485;}
-@list l2:level1
+@list l6:level1
 	{mso-level-number-format:bullet;
 	mso-level-text:;
 	mso-level-tab-stop:none;
 	mso-level-number-position:left;
 	text-indent:-18.0pt;
 	font-family:Symbol;}
-@list l2:level1 lfo3
+@list l6:level2
+	{mso-level-tab-stop:72.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l6:level3
+	{mso-level-tab-stop:108.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l6:level4
+	{mso-level-tab-stop:144.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l6:level5
+	{mso-level-tab-stop:180.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l6:level6
+	{mso-level-tab-stop:216.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l6:level7
+	{mso-level-tab-stop:252.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l6:level8
+	{mso-level-tab-stop:288.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l6:level9
+	{mso-level-tab-stop:324.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l7
+	{mso-list-id:2093161385;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-754649306 359567052 -1872596716 -2138637144 1129064344 1455994284 949514900 488927010 -457309770 -467258374;}
+@list l7:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:•;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l7:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Segoe UI Symbol";
+	mso-fareast-font-family:"Segoe UI Symbol";
+	mso-hansi-font-family:"Segoe UI Symbol";
+	mso-bidi-font-family:"Segoe UI Symbol";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l7:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:▪;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Segoe UI Symbol";
+	mso-fareast-font-family:"Segoe UI Symbol";
+	mso-hansi-font-family:"Segoe UI Symbol";
+	mso-bidi-font-family:"Segoe UI Symbol";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l7:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:•;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l7:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Segoe UI Symbol";
+	mso-fareast-font-family:"Segoe UI Symbol";
+	mso-hansi-font-family:"Segoe UI Symbol";
+	mso-bidi-font-family:"Segoe UI Symbol";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l7:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:▪;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Segoe UI Symbol";
+	mso-fareast-font-family:"Segoe UI Symbol";
+	mso-hansi-font-family:"Segoe UI Symbol";
+	mso-bidi-font-family:"Segoe UI Symbol";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l7:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:•;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:Arial;
+	mso-fareast-font-family:Arial;
+	mso-hansi-font-family:Arial;
+	mso-bidi-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l7:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Segoe UI Symbol";
+	mso-fareast-font-family:"Segoe UI Symbol";
+	mso-hansi-font-family:"Segoe UI Symbol";
+	mso-bidi-font-family:"Segoe UI Symbol";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l7:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:▪;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:0cm;
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	mso-ascii-font-family:"Segoe UI Symbol";
+	mso-fareast-font-family:"Segoe UI Symbol";
+	mso-hansi-font-family:"Segoe UI Symbol";
+	mso-bidi-font-family:"Segoe UI Symbol";
+	color:black;
+	border:none;
+	mso-ansi-font-weight:normal;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8
+	{mso-list-id:2123919669;
+	mso-list-template-ids:-1415391574;}
+@list l8:level1
+	{mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:1.0cm;
+	text-indent:0cm;
+	mso-ansi-font-size:16.0pt;
+	mso-bidi-font-size:16.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8:level2
+	{mso-level-text:"%1\.%2";
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:64.95pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8:level3
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%3;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:54.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8:level4
+	{mso-level-text:%4;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:90.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8:level5
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%5;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:126.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8:level6
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%6;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:162.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8:level7
+	{mso-level-text:%7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:198.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8:level8
+	{mso-level-number-format:alpha-lower;
+	mso-level-text:%8;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:234.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l8:level9
+	{mso-level-number-format:roman-lower;
+	mso-level-text:%9;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	margin-left:270.0pt;
+	text-indent:0cm;
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Arial",sans-serif;
+	mso-fareast-font-family:Arial;
+	color:black;
+	border:none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;
+	mso-ansi-font-style:normal;
+	text-underline:black;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;
+	vertical-align:baseline;}
+@list l6:level1 lfo9
 	{mso-level-start-at:0;}
 ol
 	{margin-bottom:0cm;}
@@ -1265,6 +2465,43 @@ ul
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;}
+table.MsoTableGrid
+	{mso-style-name:"Table Grid";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-priority:59;
+	mso-style-unhide:no;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";}
+table.TableGrid
+	{mso-style-name:TableGrid;
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-unhide:no;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 0cm 0cm 0cm;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
@@ -1410,747 +2647,1180 @@ style='font-size:18.0pt;line-height:107%'>Table of Contents<o:p></o:p></span></p
 <p class=MsoNormal align=center style='text-align:center'><span
 style='font-size:18.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoToc1 style='tab-stops:24.0pt right dotted 509.75pt'><!--[if supportFields]><span
+<p class=MsoToc1 style='tab-stops:24.0pt right dotted 450.8pt'><!--[if supportFields]><span
 style='font-size:14.0pt'><span style='mso-element:field-begin'></span><span
 style='mso-spacerun:yes'> </span>TOC \o &quot;1-3&quot; \h \z \u <span
-style='mso-element:field-separator'></span></span><![endif]--><a
-href="#_Toc130989387"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>1.</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>       </span></span><span style='mso-no-proof:yes'>INTRODUCTION</span><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989387 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300380037000000</w:data>
+style='mso-element:field-separator'></span></span><![endif]--><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345123"><span
+style='mso-bidi-font-weight:bold'>1.</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>       </span></span>INTRODUCTION<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345123 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>3</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100320033000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989388"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>1.1</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Version
-Control</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989388 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300380038000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345124"><span
+style='mso-bidi-font-weight:bold'>1.1</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Version Control<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345124 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>3</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100320034000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989389"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>1.2</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Overview</span><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989389 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300380039000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345125"><span
+style='mso-bidi-font-weight:bold'>1.2</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Overview<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345125 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>3</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100320035000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989390"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>1.3</span><span
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345126"><span
+style='mso-bidi-font-weight:bold'>1.3</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Scope<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345126 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>3</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100320036000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Scope</span><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345127"><span
+style='mso-bidi-font-weight:bold'>1.4</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Terminology<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345127 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>3</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100320037000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc1 style='tab-stops:24.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345128"><span
+style='mso-bidi-font-weight:bold'>2.</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>       </span></span>FEATURES TO BE TESTED<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345128 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>3</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100320038000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345129"><span
+style='mso-bidi-font-weight:bold'>2.1</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Sign Up (SU)<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345129 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100320039000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345130"><span
+style='mso-bidi-font-weight:bold'>2.2</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Analyze Plant Type
+(AT)<span style='color:windowtext;display:none;mso-hide:screen;text-decoration:
+none;text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345130 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330030000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345131"><span
+style='mso-bidi-font-weight:bold'>2.3</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Contribute Data
+Labeling (DL)<span style='color:windowtext;display:none;mso-hide:screen;
+text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345131 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330031000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc1 style='tab-stops:24.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345132"><span
+style='mso-bidi-font-weight:bold'>3.</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>       </span></span>FEATURES NOT TO BE
+TESTED<span style='color:windowtext;display:none;mso-hide:screen;text-decoration:
+none;text-underline:none'><span style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345132 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330032000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345133"><span
+style='mso-bidi-font-weight:bold'>3.1</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Edit Profile<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345133 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330033000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345134"><span
+style='mso-bidi-font-weight:bold'>3.2</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Add and Take Photo to
+Album<span style='color:windowtext;display:none;mso-hide:screen;text-decoration:
+none;text-underline:none'><span style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345134 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330034000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345135"><span
+style='mso-bidi-font-weight:bold'>3.3</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Find the Closest
+Pesticide Dealer<span style='color:windowtext;display:none;mso-hide:screen;
+text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345135 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330035000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345136"><span
+style='mso-bidi-font-weight:bold'>3.4</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Show Natural and
+Chemical Solution Methods<span style='color:windowtext;display:none;mso-hide:
+screen;text-decoration:none;text-underline:none'><span style='mso-tab-count:
+1 dotted'>. </span></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-begin'></span></span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'> PAGEREF
+_Toc133345136 \h </span><span style='color:windowtext;display:none;mso-hide:
+screen;text-decoration:none;text-underline:none'><span style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330036000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345137"><span
+style='mso-bidi-font-weight:bold'>3.5</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Ask to an
+Agricultural Engineer<span style='color:windowtext;display:none;mso-hide:screen;
+text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345137 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330037000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345138"><span
+style='mso-bidi-font-weight:bold'>3.6</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Check the Agricultural
+Weather Forecast<span style='color:windowtext;display:none;mso-hide:screen;
+text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345138 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330038000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc1 style='tab-stops:24.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345139"><span
+style='mso-bidi-font-weight:bold'>4.</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>       </span></span>ITEM PASS/FAIL
+CRITERIA<span style='color:windowtext;display:none;mso-hide:screen;text-decoration:
+none;text-underline:none'><span style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345139 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100330039000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345140"><span
+style='mso-bidi-font-weight:bold'>4.1</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Exit Criteria<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345140 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340030000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc1 style='tab-stops:24.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345141"><span
+style='mso-bidi-font-weight:bold'>5.</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>       </span></span>REFERENCES<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345141 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340031000000</w:data>
+</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
+style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
+minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
+minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
+
+<p class=MsoToc1 style='tab-stops:24.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345142"><span
+style='mso-bidi-font-weight:bold'>6.</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>       </span></span>TEST DESIGN
+SPECIFICATIONS<span style='color:windowtext;display:none;mso-hide:screen;
 text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989390 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390030000000</w:data>
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345142 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340032000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989391"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>1.4</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Terminology</span><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989391 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390031000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345143"><span
+style='mso-bidi-font-weight:bold'>6.1</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Sign Up (SU)<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345143 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340033000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc1 style='tab-stops:24.0pt right dotted 509.75pt'><a
-href="#_Toc130989392"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>2.</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>       </span></span><span style='mso-no-proof:yes'>FEATURES
-TO BE TESTED</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989392 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390032000000</w:data>
+<p class=MsoToc3 style='tab-stops:66.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345144"><span
+style='mso-bidi-font-weight:bold'>6.1.1</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Subfeatures to be
+tested<span style='color:windowtext;display:none;mso-hide:screen;text-decoration:
+none;text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345144 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>4</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340034000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989393"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>2.1</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Login
-(LG)</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989393 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390033000000</w:data>
+<p class=MsoToc3 style='tab-stops:66.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345145"><span
+style='mso-bidi-font-weight:bold'>6.1.2</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Test Cases<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345145 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>5</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340035000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989394"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>2.2</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Analyze
-Plant Type (AT)</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989394 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390034000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345146"><span
+style='mso-bidi-font-weight:bold'>6.2</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Analyze Plant Type
+(AT)<span style='color:windowtext;display:none;mso-hide:screen;text-decoration:
+none;text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345146 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>5</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340036000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989395"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>2.3</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Analyze
-Disease (AD)</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989395 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>3<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390035000000</w:data>
+<p class=MsoToc3 style='tab-stops:66.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345147"><span
+style='mso-bidi-font-weight:bold'>6.2.1</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Subfeatures to be tested<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345147 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>5</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340037000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989396"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>2.4</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Contribute
-Data Labeling (DL)</span><span style='color:windowtext;display:none;mso-hide:
-screen;mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989396 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390036000000</w:data>
+<p class=MsoToc3 style='tab-stops:66.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345148"><span
+style='mso-bidi-font-weight:bold'>6.2.2</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Test Cases<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345148 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>6</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340038000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc1 style='tab-stops:24.0pt right dotted 509.75pt'><a
-href="#_Toc130989397"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>3.</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>       </span></span><span style='mso-no-proof:yes'>FEATURES
-NOT TO BE TESTED</span><span style='color:windowtext;display:none;mso-hide:
-screen;mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989397 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390037000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345149"><span
+style='mso-bidi-font-weight:bold'>6.3</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Contribute Data
+Labeling (DL)<span style='color:windowtext;display:none;mso-hide:screen;
+text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345149 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>6</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100340039000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989398"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>3.1</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Edit
-Profile</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989398 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390038000000</w:data>
+<p class=MsoToc3 style='tab-stops:66.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345150"><span
+style='mso-bidi-font-weight:bold'>6.3.2</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>Test Cases<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345150 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>6</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350030000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989399"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>3.2</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Add
-and Take Photo to Album</span><span style='color:windowtext;display:none;
-mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989399 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003300390039000000</w:data>
+<p class=MsoToc1 style='tab-stops:24.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345151"><span
+style='mso-bidi-font-weight:bold'>7.</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>       </span></span>Detailed Test Cases<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345151 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>7</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350031000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989400"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>3.3</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Find
-the Closest Pesticide Dealer</span><span style='color:windowtext;display:none;
-mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989400 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300030000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345152"><span
+style='mso-bidi-font-weight:bold'>7.1</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>SU.US.01<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345152 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>7</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350032000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989401"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>3.4</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Show
-Natural and Chemical Solution Methods</span><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989401 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300031000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345153"><span
+style='mso-bidi-font-weight:bold'>7.2</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>SU.US.02<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345153 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>7</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350033000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989402"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>3.5</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Ask
-to an Agricultural Engineer</span><span style='color:windowtext;display:none;
-mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989402 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300032000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345154"><span
+style='mso-bidi-font-weight:bold'>7.3</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>SU.US.03<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345154 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>7</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350034000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989403"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>3.6</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Check
-the Agricultural Weather Forecast</span><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989403 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300033000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345155"><span
+style='mso-bidi-font-weight:bold'>7.4</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>SU.US.04<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345155 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>8</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350035000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc1 style='tab-stops:24.0pt right dotted 509.75pt'><a
-href="#_Toc130989404"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>4.</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>       </span></span><span style='mso-no-proof:yes'>ITEM
-PASS/FAIL CRITERIA</span><span style='color:windowtext;display:none;mso-hide:
-screen;mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>.. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989404 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300034000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345156"><span
+style='mso-bidi-font-weight:bold'>7.5</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>SU.SUB.01<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345156 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>8</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350036000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989405"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>4.1</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Exit
-Criteria</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989405 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300035000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345157"><span
+style='mso-bidi-font-weight:bold'>7.6</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>SU.SUB.02<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345157 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>8</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350037000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc1 style='tab-stops:24.0pt right dotted 509.75pt'><a
-href="#_Toc130989406"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>5.</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>       </span></span><span style='mso-no-proof:yes'>REFERENCES</span><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989406 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>4<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300036000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345158"><span
+style='mso-bidi-font-weight:bold'>7.7</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>SU.ID.01<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345158 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>9</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350038000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc1 style='tab-stops:24.0pt right dotted 509.75pt'><a
-href="#_Toc130989407"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>6.</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>       </span></span><span style='mso-no-proof:yes'>TEST
-DESIGN SPECIFICATIONS</span><span style='color:windowtext;display:none;
-mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989407 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>5<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300037000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345159"><span
+style='mso-bidi-font-weight:bold'>7.8</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>AT.TP.01<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345159 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>9</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100350039000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989408"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>6.1</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Login
-(LG)</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989408 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>5<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300038000000</w:data>
+<p class=MsoToc2 style='tab-stops:44.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345160"><span
+style='mso-bidi-font-weight:bold'>7.9</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>        </span></span>AT.TP.02<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345160 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>9</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100360030000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc3 style='tab-stops:66.0pt right dotted 509.75pt'><a
-href="#_Toc130989409"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>6.1.1</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Subfeatures
-to be tested</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989409 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>5<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400300039000000</w:data>
+<p class=MsoToc2 style='tab-stops:55.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345161"><span
+style='mso-bidi-font-weight:bold'>7.10</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>          </span></span>AT.UP.01<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345161 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>10</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100360031000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc3 style='tab-stops:66.0pt right dotted 509.75pt'><a
-href="#_Toc130989410"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>6.1.2</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Test
-Cases</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989410 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>5<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400310030000000</w:data>
+<p class=MsoToc2 style='tab-stops:55.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345162"><span
+style='mso-bidi-font-weight:bold'>7.11</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>          </span></span>AT.UP.02<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345162 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>10</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100360032000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989411"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>6.2</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Add
-User (AU)</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'> </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989411 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>5<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400310031000000</w:data>
+<p class=MsoToc2 style='tab-stops:55.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345163"><span
+style='mso-bidi-font-weight:bold'>7.12</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>          </span></span>DL.AD.01<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345163 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>10</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100360033000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
 
-<p class=MsoToc3 style='tab-stops:66.0pt right dotted 509.75pt'><a
-href="#_Toc130989412"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>6.2.1</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Subfeatures
-to be tested</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989412 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>6<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400310032000000</w:data>
+<p class=MsoToc2 style='tab-stops:55.0pt right dotted 450.8pt'><span
+class=MsoHyperlink><span style='mso-no-proof:yes'><a href="#_Toc133345164"><span
+style='mso-bidi-font-weight:bold'>7.13</span><span style='font-size:11.0pt;
+font-family:"Calibri",sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:
+minor-latin;mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:minor-bidi;
+color:windowtext;mso-fareast-language:EN-US;text-decoration:none;text-underline:
+none'><span style='mso-tab-count:1'>          </span></span>DL.AD.02<span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'><span style='mso-element:field-begin'></span></span><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'> PAGEREF _Toc133345164 \h </span><span style='color:windowtext;
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-separator'></span></span><![endif]--><span
+style='color:windowtext;display:none;mso-hide:screen;text-decoration:none;
+text-underline:none'>11</span><span style='color:windowtext;display:none;
+mso-hide:screen;text-decoration:none;text-underline:none'><!--[if gte mso 9]><xml>
+ <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330033003300340035003100360034000000</w:data>
 </xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
-
-<p class=MsoToc3 style='tab-stops:66.0pt right dotted 509.75pt'><a
-href="#_Toc130989413"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>6.2.2</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>Test
-Cases</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989413 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>6<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400310033000000</w:data>
-</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
-
-<p class=MsoToc1 style='tab-stops:24.0pt right dotted 509.75pt'><a
-href="#_Toc130989414"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>7.</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>       </span></span><span style='mso-no-proof:yes'>Detailed
-Test Cases</span><span style='color:windowtext;display:none;mso-hide:screen;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989414 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>7<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400310034000000</w:data>
-</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
-
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989415"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>7.1</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>LG.AD.01</span><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989415 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>7<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400310035000000</w:data>
-</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;mso-fareast-language:EN-US;mso-no-proof:yes'><o:p></o:p></span></p>
-
-<p class=MsoToc2 style='tab-stops:44.0pt right dotted 509.75pt'><a
-href="#_Toc130989416"><span style='mso-bidi-font-weight:bold;mso-no-proof:yes'>7.2</span><span
-style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
-minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
-minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;color:windowtext;mso-fareast-language:EN-US;
-mso-no-proof:yes;text-decoration:none;text-underline:none'><span
-style='mso-tab-count:1'>        </span></span><span style='mso-no-proof:yes'>LG.AD.02</span><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-tab-count:1 dotted'>. </span></span><!--[if supportFields]><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'><span style='mso-element:field-begin'></span>
-PAGEREF _Toc130989416 \h <span style='mso-element:field-separator'></span></span><![endif]--><span
-style='color:windowtext;display:none;mso-hide:screen;mso-no-proof:yes;
-text-decoration:none;text-underline:none'>7<!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F0054006F0063003100330030003900380039003400310036000000</w:data>
-</xml><![endif]--></span><!--[if supportFields]><span style='color:windowtext;
-display:none;mso-hide:screen;mso-no-proof:yes;text-decoration:none;text-underline:
-none'><span style='mso-element:field-end'></span></span><![endif]--></a><span
+display:none;mso-hide:screen;text-decoration:none;text-underline:none'><span
+style='mso-element:field-end'></span></span><![endif]--></a></span></span><span
 style='font-size:11.0pt;font-family:"Calibri",sans-serif;mso-ascii-theme-font:
 minor-latin;mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:
 minor-fareast;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
@@ -2162,34 +3832,16 @@ style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
 
 <p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
 
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<h1 style='margin-left:0cm;text-indent:0cm;mso-list:l1 level1 lfo1'><a
-name="_Toc130989387"><![if !supportLists]><span style='mso-bidi-font-size:16.0pt;
+<h1 style='margin-left:0cm;text-indent:0cm;mso-list:l5 level1 lfo6'><a
+name="_Toc133345123"><![if !supportLists]><span style='mso-bidi-font-size:16.0pt;
 line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>1.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>INTRODUCTION</a><o:p></o:p></h1>
 
 <h2 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:3.0pt;margin-left:
 43.1pt;text-indent:-28.9pt;line-height:normal;mso-pagination:widow-orphan;
-mso-list:l1 level2 lfo1;tab-stops:list 43.1pt left 2.0cm'><a
-name="_Toc130989388"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
+mso-list:l5 level2 lfo6;tab-stops:list 43.1pt left 2.0cm'><a
+name="_Toc133345124"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
 mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>1.1<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Version
 Control</a><o:p></o:p></h2>
@@ -2202,188 +3854,9 @@ Version No | Description of Changes | Date
 
 
 
-<h1 style='margin-left:1.0cm;mso-list:none'><o:p>&nbsp;</o:p></h1>
-
-<p class=MsoNormal style='margin-top:5.0pt;margin-right:0cm;margin-bottom:5.0pt;
-margin-left:0cm;line-height:150%;tab-stops:14.2pt;mso-layout-grid-align:none;
-text-autospace:none'><span lang=TR style='mso-ansi-language:TR;layout-grid-mode:
-line'><o:p>&nbsp;</o:p></span></p>
-
-<h1 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:3.0pt;margin-left:
-1.0cm;text-indent:-1.0cm;line-height:normal;mso-pagination:widow-orphan;
-mso-list:l1 level1 lfo1;tab-stops:list 1.0cm'><a name="_Toc130989392"></a><a
-name="_Ref68518464"><span style='mso-bookmark:_Toc130989392'><![if !supportLists]><span
-style='mso-bidi-font-size:16.0pt;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>FEATURES TO BE TESTED</span></a><o:p></o:p></h1>
-
-<p class=MsoNormal>This section lists and gives a brief description of all the
-major features to be tested.<span style='mso-spacerun:yes'>  </span>For each
-major feature there will be a Test Design Specification added at the end of
-this document.<o:p></o:p></p>
-
-<h2 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:3.0pt;margin-left:
-43.1pt;text-indent:-28.9pt;line-height:normal;mso-pagination:widow-orphan;
-mso-list:l1 level2 lfo1;tab-stops:list 43.1pt left 2.0cm'><a
-name="_Toc130989393"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>2.1<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Login
-(LG)</a><o:p></o:p></h2>
-
-<p class=MsoNormal>The feature that allows the registered user to log in to the
-system using mail and password.<o:p></o:p></p>
-
-<h2 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:3.0pt;margin-left:
-43.1pt;text-indent:-28.9pt;line-height:normal;mso-pagination:widow-orphan;
-mso-list:l1 level2 lfo1;tab-stops:list 43.1pt left 2.0cm'><a
-name="_Toc130989394"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>2.2<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Analyze
-Plant Type (AT)</a><o:p></o:p></h2>
-
-<p class=MsoNormal>The feature that detects the type of plant whose photo is
-uploaded to the system.<o:p></o:p></p>
-
-<h2 style='margin-left:42.55pt;text-indent:-1.0cm;mso-list:l1 level2 lfo1'><a
-name="_Toc130989395"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>2.3<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Analyze
-Disease (AD)</a><o:p></o:p></h2>
-
-<p class=MsoNormal>The feature that detects the disease of the plant whose
-photo is uploaded to the system.<o:p></o:p></p>
-
-<h2 style='margin-left:42.55pt;text-indent:-1.0cm;mso-list:l1 level2 lfo1'><a
-name="_Toc130989396"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>2.4<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Contribute
-Data Labeling (DL)</a><o:p></o:p></h2>
-
-<p class=MsoNormal>The feature that allows the obtained photo data to be
-classified and stored.<o:p></o:p></p>
-
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<h1 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:3.0pt;margin-left:
-1.0cm;text-indent:-1.0cm;line-height:normal;mso-pagination:widow-orphan;
-mso-list:l1 level1 lfo1;tab-stops:list 1.0cm'><a name="_Toc130989397"><![if !supportLists]><span
-style='mso-bidi-font-size:16.0pt;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>FEATURES NOT TO BE TESTED</a><span
-style='mso-bookmark:_Toc130989397'></span><span style='mso-bidi-font-family:
-Times-Roman'><o:p></o:p></span></h1>
-
-<h2 style='margin-left:42.55pt;text-indent:-1.0cm;mso-list:l1 level2 lfo1'><a
-name="_Toc130989398"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>3.1<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Edit
-Profile</a><o:p></o:p></h2>
-
-<h2 style='margin-left:42.55pt;text-indent:-1.0cm;mso-list:l1 level2 lfo1'><a
-name="_Toc130989399"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>3.2<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Add
-and Take Photo to Album</a><o:p></o:p></h2>
-
-<h2 style='margin-left:42.55pt;text-indent:-1.0cm;mso-list:l1 level2 lfo1'><a
-name="_Toc130989400"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>3.3<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Find
-the Closest Pesticide Dealer</a><o:p></o:p></h2>
-
-<h2 style='margin-left:42.55pt;text-indent:-1.0cm;mso-list:l1 level2 lfo1'><a
-name="_Toc130989401"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>3.4<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Show
-Natural and Chemical Solution Methods</a><o:p></o:p></h2>
-
-<h2 style='margin-left:42.55pt;text-indent:-1.0cm;mso-list:l1 level2 lfo1'><a
-name="_Toc130989402"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>3.5<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Ask
-to an Agricultural Engineer</a><o:p></o:p></h2>
-
-<h2 style='margin-left:42.55pt;text-indent:-1.0cm;mso-list:l1 level2 lfo1'><a
-name="_Toc130989403"><![if !supportLists]><span style='mso-bidi-font-size:14.0pt;
-line-height:107%;mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>3.6<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span></span><![endif]>Check
-the Agricultural Weather Forecast</a><o:p></o:p></h2>
-
-<p class=MsoNormal>These features above <span class=rynqvb><span lang=EN
-style='mso-ansi-language:EN'>are excluded from the test plan because they are
-not as important as the others.</span></span><o:p></o:p></p>
-
-<h1 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:3.0pt;margin-left:
-1.0cm;text-indent:-1.0cm;line-height:normal;mso-pagination:widow-orphan;
-mso-list:l1 level1 lfo1;tab-stops:list 1.0cm'><a name="_Toc130989404"><![if !supportLists]><span
-style='mso-bidi-font-size:16.0pt;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>ITEM PASS/FAIL CRITERIA</a><o:p></o:p></h1>
-
-<h2 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:3.0pt;margin-left:
-43.1pt;text-indent:-28.9pt;line-height:normal;mso-pagination:widow-orphan;
-mso-list:l1 level2 lfo1;tab-stops:list 28.9pt 43.1pt'><a name="_Toc130989405"></a><a
-name="_Toc262223609"><span style='mso-bookmark:_Toc130989405'><![if !supportLists]><span
-style='mso-bidi-font-size:14.0pt;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>4.1<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>Exit Criteria</span></a><o:p></o:p></h2>
-
-<p class=MsoNormal>Describe under what conditions the testing of the product is
-considered successful.<span style='mso-spacerun:yes'>  </span>Some examples
-are:<o:p></o:p></p>
-
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l2 level1 lfo3;
-mso-layout-grid-align:none;text-autospace:none'><![if !supportLists]><span
-style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol;mso-fareast-language:EN-US'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='mso-fareast-language:EN-US'>100% of
-the test cases are executed<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt;mso-list:l2 level1 lfo3;
-mso-layout-grid-align:none;text-autospace:none'><![if !supportLists]><span
-style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol;mso-fareast-language:EN-US'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='mso-fareast-language:EN-US'>95% of
-the test cases passed<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt;mso-list:l2 level1 lfo3;
-mso-layout-grid-align:none;text-autospace:none'><![if !supportLists]><span
-style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol;mso-fareast-language:EN-US'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='mso-fareast-language:EN-US'>All
-High and Medium Priority test cases passed<o:p></o:p></span></p>
-
-<p class=MsoNormal style='mso-layout-grid-align:none;text-autospace:none'><span
-style='font-family:"Times-Roman",serif;mso-bidi-font-family:Times-Roman'><o:p>&nbsp;</o:p></span></p>
-
-<h1 style='margin-top:12.0pt;margin-right:0cm;margin-bottom:3.0pt;margin-left:
-1.0cm;text-indent:-1.0cm;line-height:normal;mso-pagination:widow-orphan;
-mso-list:l1 level1 lfo1;tab-stops:list 1.0cm'><a name="_Toc130989406"><![if !supportLists]><span
-style='mso-bidi-font-size:16.0pt;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>REFERENCES</a><o:p></o:p></h1>
-
-<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
-margin-left:36.0pt;margin-bottom:.0001pt;text-indent:-18.0pt;line-height:normal;
-mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span
-style='mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><span
-style='mso-list:Ignore'>[1] <span style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><a
-href="https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/wiki/SDD">https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/wiki/SDD</a><o:p></o:p></p>
-
-<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
-margin-left:36.0pt;margin-bottom:.0001pt;text-indent:-18.0pt;line-height:normal;
-mso-list:l0 level1 lfo2;tab-stops:list 36.0pt'><![if !supportLists]><span
-style='mso-bidi-font-family:Calibri;mso-bidi-theme-font:minor-latin'><span
-style='mso-list:Ignore'>[2] <span style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><a
-href="https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/wiki/SRS">https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/wiki/SRS</a><o:p></o:p></p>
-
-<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
-margin-left:18.0pt;margin-bottom:.0001pt;line-height:normal'><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+<h2 style='mso-list:none'><o:p>&nbsp;</o:p></h2>
 
 <!--EndFragment-->
 </body>

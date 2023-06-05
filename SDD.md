@@ -74,6 +74,8 @@ The fulfillment of the conditions will be evaluated.
 ![Screenshot_1685953815](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/4b3752df-90f4-407b-b945-ed90cc3c2258)
 ### 2.2.8 Find the Closest Pesticide Dealer UI
 ![Screenshot_1685953845](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/89350eda-c05c-47c7-bfc9-7e96cd92b2d5)
+### 2.2.9 Contribute AI Model UI
+![Screenshot_1685954048](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/708d14aa-c332-45e5-bee2-4a9ef305593d)
 ## 2.3 Hardware
 ### 2.3.1 Architecture of a Cloud Based Image Classification System
 ![image](https://user-images.githubusercontent.com/117853129/213302597-1a9d1bff-6166-4ce0-80d1-942f14ffc71a.png)

@@ -63,15 +63,17 @@ The fulfillment of the conditions will be evaluated.
 ### 2.2.2. Register Screen UI
 ![Screenshot_1685953623](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/75bc2806-b456-45f7-8f54-efeb31b74eae)
 ### 2.2.3. Home Page UI
-![image](https://user-images.githubusercontent.com/101708004/210091329-407f7469-aaec-4c04-b893-7bd982970a8e.png)
+![Screenshot_1685953750](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/8cb3d1ce-3e8c-429c-a6d3-323d1bf1afaa)
 ### 2.2.4. Add and Take Photo UI
-![image](https://user-images.githubusercontent.com/101708004/210091381-0a0a8688-0239-4edb-9aad-34fa27becac1.png)
+![Screenshot_1685953699](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/40f3c15b-074f-47f3-9262-53c9e180e19f)
 ### 2.2.5 Show Result Page UI
-![image](https://user-images.githubusercontent.com/101708004/210091519-3236a6d1-ef3f-4121-8c96-f9e092e25df2.png)
+![Screenshot_1685953767](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/53d61ca1-bc7b-46f9-a196-2e1bac2274fb)
 ### 2.2.6 Show Natural Solution UI
-![image](https://user-images.githubusercontent.com/101708004/210091567-2c448c1d-9fc7-4f43-96bf-db3428b02a7d.png)
-### 2.2.7 Show Chemical Solution and Find the Closest Pesticide Dealer UI
-![image](https://user-images.githubusercontent.com/101708004/210091700-42c7ba58-5ef8-4315-aabd-cbe53c180191.png)
+![Screenshot_1685953792](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/41bf223c-c385-4c11-90fa-ba6b2336687d)
+### 2.2.7 Show Chemical Solution UI
+![Screenshot_1685953815](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/4b3752df-90f4-407b-b945-ed90cc3c2258)
+### 2.2.8 Find the Closest Pesticide Dealer UI
+![Screenshot_1685953845](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/89350eda-c05c-47c7-bfc9-7e96cd92b2d5)
 ## 2.3 Hardware
 ### 2.3.1 Architecture of a Cloud Based Image Classification System
 ![image](https://user-images.githubusercontent.com/117853129/213302597-1a9d1bff-6166-4ce0-80d1-942f14ffc71a.png)

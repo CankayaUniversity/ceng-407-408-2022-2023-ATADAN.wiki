@@ -63,11 +63,11 @@ Minimum system requirements: above 4-gb ram, 1.6 GHz Quad-Core ARM Cortex, Andro
 ![image](https://user-images.githubusercontent.com/101708004/207687795-7b345fe7-5402-4d42-924b-6726d1191018.png)
 
 
-1. ### 1.2.3.9 Contribute to Data Labeling
+1. ### 1.2.3.8 Contribute to Data Labeling
 ![image](https://user-images.githubusercontent.com/101708004/207108712-a61f5eeb-7c16-4d26-92ca-6b5a93e4adce.png)
 ![image](https://user-images.githubusercontent.com/101708004/207688251-5996bfdd-e94a-4f06-9a48-5251dab5d4aa.png)
 
-1. ### 1.2.3.10 Check the Agricultural Weather Forecast
+1. ### 1.2.3.9 Check the Agricultural Weather Forecast
 ![image](https://user-images.githubusercontent.com/101708004/209989156-930bcbfa-b124-47de-9a87-8e8a9a0813c5.png)
 ![image](https://user-images.githubusercontent.com/101708004/210638571-eddf0906-feea-4463-8bd6-6291258e7543.png)
 

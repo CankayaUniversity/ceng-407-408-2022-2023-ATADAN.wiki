@@ -59,9 +59,9 @@ The fulfillment of the conditions will be evaluated.
 
 ### 2.2 User Interface Design
 ### 2.2.1. Login Screen UI
-![image](https://user-images.githubusercontent.com/101708004/210091181-189238f9-df5c-47c1-8639-9a0bfaacbef2.png)
+![Screenshot_1685953610](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/b98c08ef-2986-4419-b9a2-0297513660ee)
 ### 2.2.2. Register Screen UI
-![image](https://user-images.githubusercontent.com/101708004/210091231-c54158e8-8c0f-4bd2-b076-f2019d779160.png)
+![Screenshot_1685953623](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-ATADAN/assets/101708004/75bc2806-b456-45f7-8f54-efeb31b74eae)
 ### 2.2.3. Home Page UI
 ![image](https://user-images.githubusercontent.com/101708004/210091329-407f7469-aaec-4c04-b893-7bd982970a8e.png)
 ### 2.2.4. Add and Take Photo UI

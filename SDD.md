@@ -39,11 +39,9 @@ The fulfillment of the conditions will be evaluated.
 ![image](https://user-images.githubusercontent.com/101708004/210090149-4ae03b3f-6dc5-488a-9534-3292c1f3c636.png)
 ### 2.1.1.5-Analyze Plant Type and Disease
 ![image](https://user-images.githubusercontent.com/101708004/210090166-17197a20-ae22-482d-9c0f-a29faff331e8.png)
-### 2.1.1.6-Ask to an Agricultural Engineer
-![image](https://user-images.githubusercontent.com/101708004/210090177-a7586611-ee9f-44e3-89b4-06a0ae7a7ce6.png)
-### 2.1.1.7-Contribute to Data Labeling
+### 2.1.1.6-Contribute to Data Labeling
 ![image](https://user-images.githubusercontent.com/101708004/210090190-4fc111ad-2b02-41f6-abfa-48c964b81177.png)
-### 2.1.1.8- Check the Agricultural Weather Forecast
+### 2.1.1.7- Check the Agricultural Weather Forecast
 ![image](https://user-images.githubusercontent.com/101708004/210090201-9612ffce-dc9e-4c9e-811d-3f566e8b4cff.png)
 ## 2.1.2 Sequence Diagram
 ### 2.1.2.1 Login Sequence Diagram
@@ -56,8 +54,6 @@ The fulfillment of the conditions will be evaluated.
 ![Untitled-Page-4](https://user-images.githubusercontent.com/64708829/210114493-686b8b13-0579-4744-a249-b37950b90845.jpg)
 ### 2.1.2.5 Analyze Plant Type and Disease
 ![Untitled-Page-5](https://user-images.githubusercontent.com/64708829/210114494-c10f71e2-6942-4772-9644-3828fa8f6368.jpg)
-### 2.1.2.6 Ask an Agricultural Engineer
-![Untitled-Page-6](https://user-images.githubusercontent.com/64708829/210114497-6c21c708-f96d-4dcb-b489-9e178f651651.jpg)
 ### 2.1.3 Class Diagram
 ![image](https://user-images.githubusercontent.com/117853129/213302799-1b4d7936-c361-400c-88f8-ff5e8fd8c7b6.png)
 
@@ -76,8 +72,6 @@ The fulfillment of the conditions will be evaluated.
 ![image](https://user-images.githubusercontent.com/101708004/210091567-2c448c1d-9fc7-4f43-96bf-db3428b02a7d.png)
 ### 2.2.7 Show Chemical Solution and Find the Closest Pesticide Dealer UI
 ![image](https://user-images.githubusercontent.com/101708004/210091700-42c7ba58-5ef8-4315-aabd-cbe53c180191.png)
-### 2.2.8 Ask to an Agricultural Engineer
-![image](https://user-images.githubusercontent.com/101708004/210091827-560f0e80-ed3c-4518-a36e-5e1a2ce9aebd.png)
 ## 2.3 Hardware
 ### 2.3.1 Architecture of a Cloud Based Image Classification System
 ![image](https://user-images.githubusercontent.com/117853129/213302597-1a9d1bff-6166-4ce0-80d1-942f14ffc71a.png)
